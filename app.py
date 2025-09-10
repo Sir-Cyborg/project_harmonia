@@ -5,7 +5,7 @@ from similarity import load_model, compute_similar_pairs
 from utils import read_two_sheets, df_to_excel_bytes
 import matplotlib as mpl
 
-st.set_page_config(page_title="Security Sentence BERT Similarity Dashboard", layout="wide")
+st.set_page_config(page_title="SBERT Similarity Dashboard", layout="wide")
 
 # Password
 def check_password():
@@ -27,7 +27,7 @@ def check_password():
         return True
 
 if check_password():
-    st.title("SBERT Similarity Dashboard")
+    st.title("Security Sentence BERT Similarity Dashboard")
     st.write("Carica un file `.xlsx` con **2 fogli** (ID + testo). Opzionalmente esegui pre-processing prima del calcolo.")
 
     # Sidebar config
